@@ -23,8 +23,8 @@ OpenDL-The deep learning training library based on Spark framework
     Author info:
     GuoDing, 
     email: guoding83128@163.com, guoding83128@gmail.com
-    Sina Weibo: weibo.com/u/1776636363
-    Twitter: twitter.com/guoding83128 
+    Sina Weibo: http://weibo.com/u/1776636363/
+    Twitter: https://twitter.com/guoding83128 
     Google group:
     broad will be created soon! 
 
