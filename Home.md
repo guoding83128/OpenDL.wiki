@@ -17,6 +17,7 @@ OpenDL-The deep learning training library based on Spark framework
     dep_lib/ All dependency jar file.
     dist/ Distribute jar.
     doc/ Include java doc, some related papers.
+    Readme.txt Some information about the core source architecture. 
 
 4 Content information
     Author info:
