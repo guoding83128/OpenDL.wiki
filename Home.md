@@ -1,4 +1,4 @@
-OpenDL-The deep learning training library based on Spark framework
+OpenDL-The deep learning training library based on Spark framework. You can find deep learning courses [here](https://skillcombo.com/topic/deep-learning/).
 
 # 1 Core idea
 
